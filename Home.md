@@ -41,7 +41,7 @@ DB_PASSWORD=(je wachtwoord behorend tot de gebruiker van de database)
 
 ## Implementatie van de beveiligingsmaatregelen
 Ten eerste wordt men op de pagina om te registreren aangemoedigd om een wachtwoordmanager te gebruiken. Een wachtwoordmanager genereert voor je namelijk meestal lange wachtwoorden met alleen maar willekeurige tekens, wat de wachtwoorden erg lastig te kraken maakt. Op de webpagina ziet het er als volgt uit:
-![image](https://github.com/CaasKop1/fpr-security-4/assets/142316634/a1b6e5be-729f-4ebd-84b1-bbb90a85ed20)
+![image](https://github.com/CaasKop1/fpr-security-4/assets/142316634/a1b6e5be-729f-4ebd-84b1-bbb90a85ed20)  
 (hierin linkt de 'here' naar de wikipedia pagina over wachtwoordmanagers).  
 In de code ziet dit deel er als volgt uit:
 ![image](https://github.com/CaasKop1/fpr-security-4/assets/142316634/ea416063-3f4d-4835-b82c-052334a3b3e8)
