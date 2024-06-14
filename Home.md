@@ -13,7 +13,7 @@ Dit is een simpele CRUD laravel-applicatie waarbij men een account kan maken en 
 Voordat ik ga uitleggen hoe deze beveiligingsmaatregelen in de applicatie zijn geïmplementeerd, leg ik eerst uit hoe je de applicatie zelf draaiende krijgt.
 
 ## Installatie
-Voordat je start heb je minimaal PHP versie 8.3 en (het liefst de nieuwste versie van) composer nodig om deze applicatie te draaien.
+0. Voordat je start heb je minimaal PHP versie 8.3 en (het liefst de nieuwste versie van) composer nodig om deze applicatie te draaien.
 
 1. Clone vervolgens de repository: `git clone https://github.com/CaasKop1/fpr-security-4.git`;
 
