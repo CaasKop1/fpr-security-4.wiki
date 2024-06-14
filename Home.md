@@ -47,7 +47,7 @@ In de code ziet dit deel er als volgt uit:
 ![image](https://github.com/CaasKop1/fpr-security-4/assets/142316634/ea416063-3f4d-4835-b82c-052334a3b3e8)
 
 ***
-Ten tweede moeten wachtwoorden minstens acht tekens lang zijn en minstens één hoofdletter, één kleine letter en een getal bevatten. Dit maakt de kans dat de gebruiker een sterk wachtwoord maakt, die lastiger is te kraken voor een hacker, groter.  
+Ten tweede moeten wachtwoorden minstens acht tekens lang zijn en minstens één hoofdletter, één kleine letter en één getal bevatten. Dit maakt de kans dat de gebruiker een sterk wachtwoord maakt, die lastiger is te kraken voor een hacker, groter.  
 Als een gebruiker registreert met een wachtwoord die niet aan die eisen voldoet, krijgt de gebruiker de volgende foutmelding:
 ![image](https://github.com/CaasKop1/fpr-security-4/assets/142316634/34ce71b2-db64-4e52-a159-7a66dae21d65)  
 Volgend algoritme controleert deze wachtwoorden:
